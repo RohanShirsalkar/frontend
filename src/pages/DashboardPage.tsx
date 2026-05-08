@@ -6,7 +6,7 @@ import { StatsCard } from "../components/dashboard/StatsCard";
 import { FloorTabs } from "../components/dashboard/FloorTabs";
 import type { Floor } from "../components/dashboard/FloorTabs";
 import { TablesGrid } from "../components/dashboard/TablesGrid";
-import type { TableData } from "../components/dashboard/TableCard";
+// import type { TableData } from "../components/dashboard/TableCard";
 // --- MOCK DATA ---
 const mockFloors: Floor[] = [
   { id: 1, name: "Main Floor" },
@@ -14,7 +14,7 @@ const mockFloors: Floor[] = [
   { id: 3, name: "Private Dining" },
 ];
 
-const mockTables: TableData[] = [
+const mockTables: any[] = [
   { id: 1, tableNumber: "T1", floorId: 1, status: "occupied", activeOrders: 2 },
   { id: 2, tableNumber: "T2", floorId: 1, status: "open", activeOrders: 0 },
   { id: 3, tableNumber: "T3", floorId: 1, status: "open", activeOrders: 0 },
